@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+user_venv="${XDG_DATA_HOME:-$HOME/.local/share}/parallax/venv"
+runtime="${PARALLAX_PYTHON:-python3}"
+if [ -x "$user_venv/bin/python" ] && [ -z "${PARALLAX_PYTHON:-}" ]; then runtime="$user_venv/bin/python"; fi
+if [ -x .venv/bin/python ] && [ -z "${PARALLAX_PYTHON:-}" ]; then runtime=.venv/bin/python; fi
+if ! "$runtime" -c 'import torch, PIL.Image, numpy, safetensors; from transformers import DepthAnythingForDepthEstimation' 2>/dev/null; then
+  python3 -m venv "$user_venv"
+  "$user_venv/bin/python" -m pip install -r requirements.txt
+fi
+./bin/setup-model
+./bin/build

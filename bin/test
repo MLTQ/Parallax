@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+./bin/build
+mkdir -p build/tests
+cd build/tests
+qmake6 ../../tests/ui.pro
+make -j"$(nproc)"
+QT_QPA_PLATFORMTHEME=generic QT_QUICK_CONTROLS_STYLE=Material QT_FORCE_STDERR_LOGGING=1 QT_QUICK_BACKEND=software QT_QPA_PLATFORM=offscreen ../ui_tests
+cd ../..
+"${PARALLAX_PYTHON:-python3}" -m unittest discover -s tests -p 'test_*.py'

@@ -1,0 +1,5 @@
+<RCC><qresource prefix="/">
+  <file>Main.qml</file>
+  <file alias="parallax.svg">../pkgbuild/parallax.svg</file>
+  <file>i18n/da.json</file>
+</qresource></RCC>

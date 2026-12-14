@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Parallax
+Name[da]=Parallax
+Comment=Convert video into stereoscopic 3D for VR headsets
+Comment[da]=Konvertér video til stereoskopisk 3D til VR-headset
+Exec=parallax open %f
+Icon=parallax
+Terminal=false
+Categories=AudioVideo;Video;AudioVideoEditing;
+StartupWMClass=parallax
+MimeType=video/mp4;video/x-matroska;video/webm;video/quicktime;

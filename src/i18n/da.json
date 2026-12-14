@@ -1,0 +1,22 @@
+{
+  "Stereo video studio": "Studie til stereovideo", "Settings changed · render to update the preview.": "Indstillinger ændret · beregn billedet igen.", "Shortcuts": "Genveje", "Open video…": "Åbn video…",
+  "SAMPLE FOOTAGE": "EKSEMPELKLIP", "SOURCE FOOTAGE": "KILDEKLIP", "MONITOR": "VISNING",
+  "Source": "Kilde", "Depth": "Dybde", "Stereo": "Stereo", "Rendering frame…": "Beregner billede…",
+  "Preview unavailable": "Forhåndsvisning utilgængelig", "Preview time": "Tidspunkt",
+  "Frame preview": "Forhåndsvisning", "Sintel excerpt · © Blender Foundation": "Uddrag af Sintel · © Blender Foundation",
+  "Choose a time to inspect a frame.": "Vælg et tidspunkt for at se et billede.", "Render frame": "Beregn billede",
+  "AI upscaling": "AI-opskalering", "Off": "Fra", "2×": "2×", "2× AI upscaling": "2× AI-opskalering",
+  "Stereo settings": "Stereoindstillinger", "Depth strength": "Dybdevirkning",
+  "Increase the distance between the two eye views for a stronger 3D effect.": "Øg afstanden mellem de to synsvinkler for at forstærke 3D-effekten.",
+  "Side-by-side layout": "Side om side", "Full SBS": "Fuld SBS", "Half SBS": "Halv SBS",
+  "Packs both eyes into one frame width.": "Samler begge synsvinkler i én billedbredde.",
+  "Preserves the full width of each eye.": "Bevarer den fulde bredde for hvert øje.",
+  "Output": "Opløsning", "Format": "Format", "Audio": "Lyd", "Silent": "Ingen lyd",
+  "Play export": "Afspil video", "Cancel": "Annuller", "Export 3D video…": "Eksportér 3D-video…",
+  "Attention needed": "Se fejlmeddelelse", "Exporting · %1%": "Eksporterer · %1%", "Reading video…": "Læser video…",
+  "Ready": "Klar", "Cancelled": "Annulleret", "Export complete": "Eksport færdig",
+  "Cancel processing and quit?": "Annullér behandlingen og afslut?", "Keyboard shortcuts": "Tastaturgenveje",
+  "Open video": "Åbn video", "Export 3D video": "Eksportér 3D-video", "Show shortcuts": "Vis genveje", "Quit": "Afslut",
+  "Open": "Åbn", "Export": "Eksportér", "Open Video File": "Åbn videofil", "Save Video File": "Gem videofil",
+  "Video files": "Videofiler", "All files": "Alle filer", "MP4 video": "MP4-video"
+}

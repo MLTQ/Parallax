@@ -1,0 +1,30 @@
+pkgname=parallax
+pkgver=0.2.0
+pkgrel=1
+pkgdesc='Convert ordinary videos to stereoscopic 3D on a local GPU or CPU'
+arch=('x86_64' 'aarch64')
+license=('MIT' 'Apache-2.0' 'BSD-3-Clause' 'CC-BY-3.0')
+depends=('qt6-base' 'qt6-declarative' 'qt6-svg' 'xdg-desktop-portal' 'ffmpeg' 'python')
+optdepends=('qt6-wayland: native Wayland support' 'python-pytorch: depth inference' 'python-transformers: Depth Anything model runtime' 'python-pillow: frame preview' 'python-numpy: frame processing' 'python-safetensors: model loading')
+options=('!debug')
+makedepends=('gcc' 'make' 'licenses')
+source=()
+sha256sums=()
+
+build() {
+  cd "$startdir/.."
+  ./bin/setup-model
+  ./bin/build
+}
+
+package() {
+  cd "$startdir/.."
+  install -Dm755 build/parallax "$pkgdir/usr/bin/parallax"
+  install -Dm644 src/engine.py src/upscaler.py -t "$pkgdir/usr/share/parallax/src"
+  install -Dm644 requirements.txt "$pkgdir/usr/share/parallax/requirements.txt"
+  install -Dm644 assets/* -t "$pkgdir/usr/share/parallax/assets"
+  install -Dm644 build/model/config.json build/model/preprocessor_config.json build/model/model.safetensors build/model/realesr-general-x4v3.pth -t "$pkgdir/usr/share/parallax/model"
+  install -Dm644 LICENSE docs/NOTICE.md docs/Real-ESRGAN-LICENSE.txt /usr/share/licenses/spdx/Apache-2.0.txt -t "$pkgdir/usr/share/licenses/$pkgname"
+  install -Dm644 pkgbuild/parallax.svg "$pkgdir/usr/share/icons/hicolor/scalable/apps/parallax.svg"
+  install -Dm644 pkgbuild/parallax.desktop "$pkgdir/usr/share/applications/parallax.desktop"
+}
